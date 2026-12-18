@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse AirPods models and prices.">
+  <title>Shop | AirPods Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">AirPods Hub</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">&#9776;</button>
+    <nav aria-label="Main navigation">
+      <ul id="nav-menu" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" aria-current="page">Shop</a></li>
+        <li><a href="contact.html">Order</a></li>
+        <li><button id="theme-toggle" class="theme-btn" type="button" aria-pressed="false">Dark mode</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Shop AirPods</h1>
+    <p class="lead">Filter by type, then tap Order.</p>
+    <div class="filters" role="group" aria-label="Filter products">
+      <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter" data-filter="standard" aria-pressed="false">AirPods</button>
+      <button type="button" class="filter" data-filter="pro" aria-pressed="false">Pro</button>
+      <button type="button" class="filter" data-filter="max" aria-pressed="false">Max</button>
+    </div>
+    <div class="grid" id="project-grid">
+      <article class="card product" data-category="pro">
+        <img src="airpodspro2.jpg" alt="AirPods Pro with silicone tips in their white charging case" width="450" height="450" loading="lazy">
+        <h2>AirPods Pro</h2><p>Pro-level sound at a friendly price. Noise cancellation blocks out distractions, and transparency mode lets you hear the world around you when you need to.</p>
+        <ul class="specs"><li>Active noise cancellation</li><li>Transparency mode</li><li>Snug in-ear fit with silicone tips</li><li>Charging case included</li></ul>
+        <p class="price">GH₵ 200</p>
+        <a class="btn" href="contact.html?product=AirPods%20Pro">Order this</a>
+      </article>
+      <article class="card product" data-category="standard">
+        <span class="badge">Popular</span>
+        <img src="airpods4.jpg" alt="AirPods 4 earbuds resting in their white USB-C charging case" width="450" height="450" loading="lazy">
+        <h2>AirPods 4</h2><p>The newest everyday AirPods. A redesigned driver and acoustic architecture give richer, more natural sound, with clearer calls thanks to advanced voice isolation.</p>
+        <ul class="specs"><li>Personalized spatial audio</li><li>Bluetooth 5.3 and Apple H2 chip</li><li>Up to 5 hours per charge, 30 hours with case</li><li>USB-C case, IP54 sweat and water resistant</li><li>Force sensor: press to play, pause or answer</li></ul>
+        <p class="price">GH₵ 220</p>
+        <a class="btn" href="contact.html?product=AirPods%204">Order this</a>
+      </article>
+      <article class="card product" data-category="pro">
+        <img src="airpodspro2.jpg" alt="AirPods Pro with silicone tips in their white charging case" width="450" height="450" loading="lazy">
+        <h2>AirPods Pro 2</h2><p>Pro-level sound and ultimate control. Up to 2x more noise cancellation, adaptive audio that blends noise control with transparency, and four silicone tip sizes for the perfect fit.</p>
+        <ul class="specs"><li>Active noise cancellation 2x</li><li>Transparency mode and adaptive audio</li><li>Up to 6 hours listening, 30 with MagSafe case</li><li>Touch control: swipe to change volume</li><li>IP54 sweat and water resistant, Find My support</li></ul>
+        <p class="price">GH₵ 240</p>
+        <a class="btn" href="contact.html?product=AirPods%20Pro%202">Order this</a>
+      </article>
+      <article class="card product" data-category="pro">
+        <span class="badge">New</span>
+        <img src="airpodspro3.jpg" alt="AirPods Pro 3 with silicone tips in their white charging case" width="450" height="450" loading="lazy">
+        <h2>AirPods Pro 3</h2><p>Next-level sound, ultimate control. Smarter efficiency from the H2 chip, upgraded noise cancellation and clearer calls that reduce wind and background noise.</p>
+        <ul class="specs"><li>Active noise cancellation 2.0</li><li>Adaptive audio and personalized spatial audio</li><li>Up to 6 hours listening, 30 with case</li><li>MagSafe and USB-C charging case</li><li>Touch control and IP54 water resistance</li></ul>
+        <p class="price">GH₵ 270</p>
+        <a class="btn" href="contact.html?product=AirPods%20Pro%203">Order this</a>
+      </article>
+      <article class="card product" data-category="max">
+        <img src="airpodsmax.jpg" alt="Silver AirPods Max over-ear headphones" width="450" height="450" loading="lazy">
+        <h2>AirPods Max (good quality)</h2><p>The AirPods Max look and over-ear comfort at a budget-friendly price. A good pick if you want big headphones without the big price.</p>
+        <ul class="specs"><li>Over-ear design with cushioned ear cups</li><li>Noise cancellation</li><li>Wireless Bluetooth connection</li><li>Carry case included</li></ul>
+        <p class="price">GH₵ 500</p>
+        <a class="btn" href="contact.html?product=AirPods%20Max%20(good%20quality)">Order this</a>
+      </article>
+      <article class="card product" data-category="max">
+        <img src="airpodsmax.jpg" alt="Silver AirPods Max over-ear headphones" width="450" height="450" loading="lazy">
+        <h2>AirPods Max (high quality)</h2><p>Our top grade AirPods Max. Ultimate over-ear experience with high-fidelity audio, active noise cancellation, transparency mode and spatial audio with head tracking.</p>
+        <ul class="specs"><li>High-fidelity audio</li><li>Active noise cancellation and transparency mode</li><li>Spatial audio with dynamic head tracking</li><li>Up to 20 hours of listening time</li><li>Smart Case included</li></ul>
+        <p class="price">GH₵ 1,500</p>
+        <a class="btn" href="contact.html?product=AirPods%20Max%20(high%20quality)">Order this</a>
+      </article>
+    </div>
+    <p id="empty-msg" hidden>No products in this category yet.</p>
+  </main>
+  <footer class="site-footer"><p>&copy; 2026 AirPods Hub. Accra &amp; Kumasi, Ghana. <a href="https://wa.me/233249000892">WhatsApp +233 24 900 0892</a> &middot; <a href="mailto:Lloydantwi9@gmail.com">Lloydantwi9@gmail.com</a> &middot; <a href="https://www.snapchat.com/add/l.antwi">Snapchat: l.antwi</a>. Built with HTML, CSS and JavaScript.</p></footer>
+  <script src="main.js"></script>
+</body>
+</html>
